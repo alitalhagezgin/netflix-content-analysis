@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import TypeFilter from './components/TypeFilter.jsx'
+import ChartSections from './sections/ChartSections.jsx'
 import { useDatasets } from './lib/data.js'
 import { fmtDate, fmtInt } from './lib/format.js'
 
@@ -64,7 +65,9 @@ export default function App() {
             <Intro meta={data.meta} />
             <div className="filter-bar">
               <TypeFilter value={type} onChange={setType} />
+              <p className="filter-hint">Applies to every chart below unless marked otherwise.</p>
             </div>
+            <ChartSections data={data} type={type} />
           </>
         )}
       </main>

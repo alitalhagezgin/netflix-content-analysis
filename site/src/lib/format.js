@@ -22,3 +22,14 @@ export const fmtDate = (iso) => {
   const [y, m, d] = iso.split('-').map(Number)
   return `${monthLong(m)} ${d}, ${y}`
 }
+
+/** Clean axis ticks from 0 to just above `max` (steps of 1, 2, 2.5 or 5 x 10^k). */
+export function niceTicks(max, target = 4) {
+  if (!max) return [0, 1]
+  const raw = max / target
+  const mag = 10 ** Math.floor(Math.log10(raw))
+  const step = [1, 2, 2.5, 5, 10].map((m) => m * mag).find((s) => s >= raw)
+  const ticks = []
+  for (let v = 0; v < max + step; v += step) ticks.push(v)
+  return ticks
+}

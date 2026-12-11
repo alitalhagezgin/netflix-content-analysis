@@ -82,7 +82,7 @@ a {
   padding: 0;
   margin: 0 0 16px;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
   gap: 12px;
 }
 
@@ -364,4 +364,113 @@ td.left {
   .chart {
     padding: 12px 4px 8px;
   }
+}
+
+/* Heatmap ---------------------------------------------------------------- */
+.heatmap-readout {
+  margin: 0 8px 8px;
+  font-size: 13px;
+  color: var(--ink);
+  min-height: 1.5em;
+}
+
+.heatmap-scroll {
+  overflow-x: auto;
+}
+
+.heatmap-grid {
+  display: grid;
+  grid-template-columns: 52px repeat(12, minmax(24px, 1fr));
+  gap: 2px;
+  min-width: 360px;
+  padding: 0 8px;
+}
+
+.heatmap-col,
+.heatmap-row {
+  color: var(--ink-2);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.heatmap-col {
+  text-align: center;
+  padding-bottom: 4px;
+}
+
+.heatmap-row {
+  display: flex;
+  align-items: center;
+}
+
+.heatmap-cell {
+  height: 32px;
+  border-radius: 4px;
+  cursor: default;
+  outline-offset: -2px;
+}
+
+.heatmap-cell.active,
+.heatmap-cell:hover {
+  outline: 2px solid var(--ink);
+}
+
+.heatmap-cell.partial {
+  background-image: radial-gradient(circle at 50% 50%, var(--ink) 0 2px, transparent 2.5px);
+}
+
+.no-data {
+  background: repeating-linear-gradient(135deg, var(--surface-2) 0 3px, var(--surface) 3px 6px);
+}
+
+.heatmap-legend {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 8px 0;
+  color: var(--ink-2);
+  font-size: 12px;
+}
+
+.heatmap-ramp {
+  width: 120px;
+  height: 10px;
+  border-radius: 2px;
+}
+
+.heatmap-key {
+  width: 14px;
+  height: 10px;
+  border-radius: 2px;
+  margin-left: 12px;
+  border: 1px solid var(--border);
+}
+
+/* Small multiples -------------------------------------------------------- */
+.multiples {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 16px 12px;
+}
+
+.multiple {
+  margin: 0;
+}
+
+.multiple figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 13px;
+  padding: 0 8px 4px;
+}
+
+.multiple-total {
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.recharts-wrapper:focus,
+.recharts-surface:focus {
+  outline: none;
 }
