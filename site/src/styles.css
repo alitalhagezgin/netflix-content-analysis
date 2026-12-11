@@ -474,3 +474,31 @@ td.left {
 .recharts-surface:focus {
   outline: none;
 }
+
+/* Cleaning report -------------------------------------------------------- */
+.tiles-small .tile-value {
+  font-size: 20px;
+}
+
+.table-card {
+  margin-top: 16px;
+  font-size: 13px;
+}
+
+.table-card td.wrap {
+  white-space: normal;
+  min-width: 180px;
+  vertical-align: top;
+}
+
+.table-card td {
+  vertical-align: top;
+}
+
+code {
+  font-family: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  font-size: 0.9em;
+  background: var(--surface-2);
+  border-radius: 4px;
+  padding: 1px 5px;
+}

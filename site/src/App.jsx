@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import TypeFilter from './components/TypeFilter.jsx'
 import ChartSections from './sections/ChartSections.jsx'
+import CleaningReport from './sections/CleaningReport.jsx'
 import { useDatasets } from './lib/data.js'
 import { fmtDate, fmtInt } from './lib/format.js'
 
@@ -68,6 +69,7 @@ export default function App() {
               <p className="filter-hint">Applies to every chart below unless marked otherwise.</p>
             </div>
             <ChartSections data={data} type={type} />
+            <CleaningReport report={data.cleaning_report} />
           </>
         )}
       </main>
