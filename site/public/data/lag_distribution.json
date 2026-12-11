@@ -1,0 +1,78 @@
+{
+ "bins": [
+  {
+   "bin": "Same year",
+   "Movie": 1862,
+   "Movie_share": 0.3038,
+   "TV Show": 1379,
+   "TV Show_share": 0.5196
+  },
+  {
+   "bin": "1 yr",
+   "Movie": 1178,
+   "Movie_share": 0.1922,
+   "TV Show": 407,
+   "TV Show_share": 0.1534
+  },
+  {
+   "bin": "2 yrs",
+   "Movie": 491,
+   "Movie_share": 0.0801,
+   "TV Show": 223,
+   "TV Show_share": 0.084
+  },
+  {
+   "bin": "3–5 yrs",
+   "Movie": 811,
+   "Movie_share": 0.1323,
+   "TV Show": 308,
+   "TV Show_share": 0.1161
+  },
+  {
+   "bin": "6–10 yrs",
+   "Movie": 712,
+   "Movie_share": 0.1162,
+   "TV Show": 207,
+   "TV Show_share": 0.078
+  },
+  {
+   "bin": "11–20 yrs",
+   "Movie": 613,
+   "Movie_share": 0.1,
+   "TV Show": 92,
+   "TV Show_share": 0.0347
+  },
+  {
+   "bin": "21+ yrs",
+   "Movie": 462,
+   "Movie_share": 0.0754,
+   "TV Show": 38,
+   "TV Show_share": 0.0143
+  }
+ ],
+ "stats": {
+  "All": {
+   "n": 8783,
+   "median": 1.0,
+   "mean": 4.7,
+   "same_year_share": 0.369,
+   "over_10_share": 0.1372
+  },
+  "Movie": {
+   "n": 6129,
+   "median": 2.0,
+   "mean": 5.73,
+   "same_year_share": 0.3038,
+   "over_10_share": 0.1754
+  },
+  "TV Show": {
+   "n": 2654,
+   "median": 0.0,
+   "mean": 2.31,
+   "same_year_share": 0.5196,
+   "over_10_share": 0.049
+  }
+ },
+ "excluded_negative": 14,
+ "excluded_missing": 10
+}

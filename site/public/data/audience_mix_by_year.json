@@ -1,0 +1,250 @@
+{
+ "groups": [
+  "Kids",
+  "Teens",
+  "Adults",
+  "Unrated"
+ ],
+ "by_type": {
+  "All": [
+   {
+    "year": 2016,
+    "partial": false,
+    "total": 429,
+    "Kids": 118,
+    "Kids_share": 0.2751,
+    "Teens": 104,
+    "Teens_share": 0.2424,
+    "Adults": 177,
+    "Adults_share": 0.4126,
+    "Unrated": 30,
+    "Unrated_share": 0.0699
+   },
+   {
+    "year": 2017,
+    "partial": false,
+    "total": 1188,
+    "Kids": 295,
+    "Kids_share": 0.2483,
+    "Teens": 352,
+    "Teens_share": 0.2963,
+    "Adults": 513,
+    "Adults_share": 0.4318,
+    "Unrated": 28,
+    "Unrated_share": 0.0236
+   },
+   {
+    "year": 2018,
+    "partial": false,
+    "total": 1649,
+    "Kids": 351,
+    "Kids_share": 0.2129,
+    "Teens": 504,
+    "Teens_share": 0.3056,
+    "Adults": 779,
+    "Adults_share": 0.4724,
+    "Unrated": 15,
+    "Unrated_share": 0.0091
+   },
+   {
+    "year": 2019,
+    "partial": false,
+    "total": 2016,
+    "Kids": 436,
+    "Kids_share": 0.2163,
+    "Teens": 629,
+    "Teens_share": 0.312,
+    "Adults": 945,
+    "Adults_share": 0.4688,
+    "Unrated": 6,
+    "Unrated_share": 0.003
+   },
+   {
+    "year": 2020,
+    "partial": false,
+    "total": 1879,
+    "Kids": 459,
+    "Kids_share": 0.2443,
+    "Teens": 561,
+    "Teens_share": 0.2986,
+    "Adults": 859,
+    "Adults_share": 0.4572,
+    "Unrated": 0,
+    "Unrated_share": 0.0
+   },
+   {
+    "year": 2021,
+    "partial": true,
+    "total": 1498,
+    "Kids": 347,
+    "Kids_share": 0.2316,
+    "Teens": 472,
+    "Teens_share": 0.3151,
+    "Adults": 679,
+    "Adults_share": 0.4533,
+    "Unrated": 0,
+    "Unrated_share": 0.0
+   }
+  ],
+  "Movie": [
+   {
+    "year": 2016,
+    "partial": false,
+    "total": 253,
+    "Kids": 50,
+    "Kids_share": 0.1976,
+    "Teens": 46,
+    "Teens_share": 0.1818,
+    "Adults": 128,
+    "Adults_share": 0.5059,
+    "Unrated": 29,
+    "Unrated_share": 0.1146
+   },
+   {
+    "year": 2017,
+    "partial": false,
+    "total": 839,
+    "Kids": 180,
+    "Kids_share": 0.2145,
+    "Teens": 214,
+    "Teens_share": 0.2551,
+    "Adults": 420,
+    "Adults_share": 0.5006,
+    "Unrated": 25,
+    "Unrated_share": 0.0298
+   },
+   {
+    "year": 2018,
+    "partial": false,
+    "total": 1237,
+    "Kids": 233,
+    "Kids_share": 0.1884,
+    "Teens": 405,
+    "Teens_share": 0.3274,
+    "Adults": 585,
+    "Adults_share": 0.4729,
+    "Unrated": 14,
+    "Unrated_share": 0.0113
+   },
+   {
+    "year": 2019,
+    "partial": false,
+    "total": 1424,
+    "Kids": 282,
+    "Kids_share": 0.198,
+    "Teens": 467,
+    "Teens_share": 0.3279,
+    "Adults": 669,
+    "Adults_share": 0.4698,
+    "Unrated": 6,
+    "Unrated_share": 0.0042
+   },
+   {
+    "year": 2020,
+    "partial": false,
+    "total": 1284,
+    "Kids": 293,
+    "Kids_share": 0.2282,
+    "Teens": 421,
+    "Teens_share": 0.3279,
+    "Adults": 570,
+    "Adults_share": 0.4439,
+    "Unrated": 0,
+    "Unrated_share": 0.0
+   },
+   {
+    "year": 2021,
+    "partial": true,
+    "total": 993,
+    "Kids": 201,
+    "Kids_share": 0.2024,
+    "Teens": 346,
+    "Teens_share": 0.3484,
+    "Adults": 446,
+    "Adults_share": 0.4491,
+    "Unrated": 0,
+    "Unrated_share": 0.0
+   }
+  ],
+  "TV Show": [
+   {
+    "year": 2016,
+    "partial": false,
+    "total": 176,
+    "Kids": 68,
+    "Kids_share": 0.3864,
+    "Teens": 58,
+    "Teens_share": 0.3295,
+    "Adults": 49,
+    "Adults_share": 0.2784,
+    "Unrated": 1,
+    "Unrated_share": 0.0057
+   },
+   {
+    "year": 2017,
+    "partial": false,
+    "total": 349,
+    "Kids": 115,
+    "Kids_share": 0.3295,
+    "Teens": 138,
+    "Teens_share": 0.3954,
+    "Adults": 93,
+    "Adults_share": 0.2665,
+    "Unrated": 3,
+    "Unrated_share": 0.0086
+   },
+   {
+    "year": 2018,
+    "partial": false,
+    "total": 412,
+    "Kids": 118,
+    "Kids_share": 0.2864,
+    "Teens": 99,
+    "Teens_share": 0.2403,
+    "Adults": 194,
+    "Adults_share": 0.4709,
+    "Unrated": 1,
+    "Unrated_share": 0.0024
+   },
+   {
+    "year": 2019,
+    "partial": false,
+    "total": 592,
+    "Kids": 154,
+    "Kids_share": 0.2601,
+    "Teens": 162,
+    "Teens_share": 0.2736,
+    "Adults": 276,
+    "Adults_share": 0.4662,
+    "Unrated": 0,
+    "Unrated_share": 0.0
+   },
+   {
+    "year": 2020,
+    "partial": false,
+    "total": 595,
+    "Kids": 166,
+    "Kids_share": 0.279,
+    "Teens": 140,
+    "Teens_share": 0.2353,
+    "Adults": 289,
+    "Adults_share": 0.4857,
+    "Unrated": 0,
+    "Unrated_share": 0.0
+   },
+   {
+    "year": 2021,
+    "partial": true,
+    "total": 505,
+    "Kids": 146,
+    "Kids_share": 0.2891,
+    "Teens": 126,
+    "Teens_share": 0.2495,
+    "Adults": 233,
+    "Adults_share": 0.4614,
+    "Unrated": 0,
+    "Unrated_share": 0.0
+   }
+  ]
+ }
+}

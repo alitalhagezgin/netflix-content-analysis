@@ -1,0 +1,61 @@
+{
+ "rows": [
+  {
+   "year": 2016,
+   "partial": false,
+   "Movie": 253,
+   "TV Show": 176,
+   "All": 429
+  },
+  {
+   "year": 2017,
+   "partial": false,
+   "Movie": 839,
+   "TV Show": 349,
+   "All": 1188
+  },
+  {
+   "year": 2018,
+   "partial": false,
+   "Movie": 1237,
+   "TV Show": 412,
+   "All": 1649
+  },
+  {
+   "year": 2019,
+   "partial": false,
+   "Movie": 1424,
+   "TV Show": 592,
+   "All": 2016
+  },
+  {
+   "year": 2020,
+   "partial": false,
+   "Movie": 1284,
+   "TV Show": 595,
+   "All": 1879
+  },
+  {
+   "year": 2021,
+   "partial": true,
+   "Movie": 993,
+   "TV Show": 505,
+   "All": 1498
+  }
+ ],
+ "same_period": {
+  "through": "September 25",
+  "current_year": 2021,
+  "current": {
+   "Movie": 993,
+   "TV Show": 505,
+   "All": 1498
+  },
+  "previous_year": 2020,
+  "previous": {
+   "Movie": 944,
+   "TV Show": 419,
+   "All": 1363
+  }
+ }
+}

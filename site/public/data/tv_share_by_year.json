@@ -1,0 +1,44 @@
+[
+ {
+  "year": 2016,
+  "partial": false,
+  "tv": 176,
+  "total": 429,
+  "tv_share": 0.4103
+ },
+ {
+  "year": 2017,
+  "partial": false,
+  "tv": 349,
+  "total": 1188,
+  "tv_share": 0.2938
+ },
+ {
+  "year": 2018,
+  "partial": false,
+  "tv": 412,
+  "total": 1649,
+  "tv_share": 0.2498
+ },
+ {
+  "year": 2019,
+  "partial": false,
+  "tv": 592,
+  "total": 2016,
+  "tv_share": 0.2937
+ },
+ {
+  "year": 2020,
+  "partial": false,
+  "tv": 595,
+  "total": 1879,
+  "tv_share": 0.3167
+ },
+ {
+  "year": 2021,
+  "partial": true,
+  "tv": 505,
+  "total": 1498,
+  "tv_share": 0.3371
+ }
+]

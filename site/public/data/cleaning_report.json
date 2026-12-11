@@ -1,0 +1,307 @@
+{
+ "source_file": "data/raw/netflix_titles.csv",
+ "rows_raw": 8807,
+ "rows_clean": 8807,
+ "columns_raw": 12,
+ "columns_clean": 23,
+ "duplicates_removed": 0,
+ "unparseable_dates": 0,
+ "missing_dates": 10,
+ "misplaced_durations_fixed": 3,
+ "negative_lag_rows": 14,
+ "missing_by_column": [
+  {
+   "column": "show_id",
+   "raw": 0,
+   "clean": 0,
+   "unknown_placeholder": 0
+  },
+  {
+   "column": "type",
+   "raw": 0,
+   "clean": 0,
+   "unknown_placeholder": 0
+  },
+  {
+   "column": "title",
+   "raw": 0,
+   "clean": 0,
+   "unknown_placeholder": 0
+  },
+  {
+   "column": "director",
+   "raw": 2634,
+   "clean": 0,
+   "unknown_placeholder": 2634
+  },
+  {
+   "column": "cast",
+   "raw": 825,
+   "clean": 0,
+   "unknown_placeholder": 825
+  },
+  {
+   "column": "country",
+   "raw": 831,
+   "clean": 0,
+   "unknown_placeholder": 831
+  },
+  {
+   "column": "date_added",
+   "raw": 10,
+   "clean": 10,
+   "unknown_placeholder": 0
+  },
+  {
+   "column": "release_year",
+   "raw": 0,
+   "clean": 0,
+   "unknown_placeholder": 0
+  },
+  {
+   "column": "rating",
+   "raw": 4,
+   "clean": 7,
+   "unknown_placeholder": 0
+  },
+  {
+   "column": "duration",
+   "raw": 3,
+   "clean": 0,
+   "unknown_placeholder": 0
+  },
+  {
+   "column": "listed_in",
+   "raw": 0,
+   "clean": 0,
+   "unknown_placeholder": 0
+  },
+  {
+   "column": "description",
+   "raw": 0,
+   "clean": 0,
+   "unknown_placeholder": 0
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "name": "strip_and_dedupe",
+   "description": "Strip whitespace in text columns; drop exact duplicate rows",
+   "rows_before": 8807,
+   "rows_after": 8807,
+   "rows_fixed": 89,
+   "missing_changes": {},
+   "details": {
+    "duplicates_removed": 0,
+    "stripped_cells_per_column": {
+     "title": 1,
+     "date_added": 88
+    }
+   }
+  },
+  {
+   "step": 2,
+   "name": "parse_date_added",
+   "description": "Parse date_added; derive year_added and month_added",
+   "rows_before": 8807,
+   "rows_after": 8807,
+   "rows_fixed": 8797,
+   "missing_changes": {
+    "year_added": {
+     "before": null,
+     "after": 10
+    },
+    "month_added": {
+     "before": null,
+     "after": 10
+    }
+   },
+   "details": {
+    "missing_dates": 10,
+    "unparseable_dates": 0,
+    "unparseable_show_ids": [],
+    "min_date": "2008-01-01",
+    "max_date": "2021-09-25"
+   }
+  },
+  {
+   "step": 3,
+   "name": "fix_misplaced_duration",
+   "description": "Move durations found in rating (e.g. '74 min') into duration",
+   "rows_before": 8807,
+   "rows_after": 8807,
+   "rows_fixed": 3,
+   "missing_changes": {
+    "rating": {
+     "before": 4,
+     "after": 7
+    },
+    "duration": {
+     "before": 3,
+     "after": 0
+    }
+   },
+   "details": {
+    "affected_show_ids": [
+     "s5542",
+     "s5795",
+     "s5814"
+    ]
+   }
+  },
+  {
+   "step": 4,
+   "name": "split_duration",
+   "description": "Split duration into duration_value and duration_unit",
+   "rows_before": 8807,
+   "rows_after": 8807,
+   "rows_fixed": 8807,
+   "missing_changes": {
+    "duration_value": {
+     "before": null,
+     "after": 0
+    },
+    "duration_unit": {
+     "before": null,
+     "after": 0
+    }
+   },
+   "details": {
+    "missing_duration": 0,
+    "unit_counts": {
+     "min": 6131,
+     "season": 2676
+    }
+   }
+  },
+  {
+   "step": 5,
+   "name": "fill_unknown",
+   "description": "Fill missing director/cast/country with 'Unknown' and add has_* flags",
+   "rows_before": 8807,
+   "rows_after": 8807,
+   "rows_fixed": 4290,
+   "missing_changes": {
+    "director": {
+     "before": 2634,
+     "after": 0
+    },
+    "cast": {
+     "before": 825,
+     "after": 0
+    },
+    "country": {
+     "before": 831,
+     "after": 0
+    },
+    "has_director": {
+     "before": null,
+     "after": 0
+    },
+    "has_cast": {
+     "before": null,
+     "after": 0
+    },
+    "has_country": {
+     "before": null,
+     "after": 0
+    }
+   },
+   "details": {
+    "filled_with_unknown": {
+     "director": 2634,
+     "cast": 825,
+     "country": 831
+    }
+   }
+  },
+  {
+   "step": 6,
+   "name": "add_primary_country",
+   "description": "Take the first listed country as primary_country",
+   "rows_before": 8807,
+   "rows_after": 8807,
+   "rows_fixed": 2,
+   "missing_changes": {
+    "primary_country": {
+     "before": null,
+     "after": 0
+    }
+   },
+   "details": {
+    "leading_comma_show_ids": [
+     "s194",
+     "s366"
+    ],
+    "unknown_primary_country": 831
+   }
+  },
+  {
+   "step": 7,
+   "name": "map_audience_group",
+   "description": "Map rating to Kids / Teens / Adults / Unrated",
+   "rows_before": 8807,
+   "rows_after": 8807,
+   "rows_fixed": 7,
+   "missing_changes": {
+    "audience_group": {
+     "before": null,
+     "after": 0
+    }
+   },
+   "details": {
+    "missing_rating_as_unrated": 7,
+    "group_counts": {
+     "Adults": 4009,
+     "Teens": 2650,
+     "Kids": 2058,
+     "Unrated": 90
+    }
+   }
+  },
+  {
+   "step": 8,
+   "name": "add_lag_years",
+   "description": "lag_years = year_added - release_year; flag negatives",
+   "rows_before": 8807,
+   "rows_after": 8807,
+   "rows_fixed": 0,
+   "missing_changes": {
+    "lag_years": {
+     "before": null,
+     "after": 10
+    },
+    "lag_is_error": {
+     "before": null,
+     "after": 0
+    }
+   },
+   "details": {
+    "negative_lag_rows": 14,
+    "negative_lag_show_ids": [
+     "s1552",
+     "s1697",
+     "s2921",
+     "s3169",
+     "s3288",
+     "s3370",
+     "s3434",
+     "s4845",
+     "s4846",
+     "s5395",
+     "s5659",
+     "s5678",
+     "s7064",
+     "s7113"
+    ],
+    "missing_lag": 10
+   }
+  }
+ ],
+ "long_tables": {
+  "titles_genres": 19323,
+  "titles_countries": 10012,
+  "titles_directors": 6977
+ }
+}

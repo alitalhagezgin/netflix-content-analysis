@@ -1,0 +1,311 @@
+{
+ "All": {
+  "genres": [
+   "International Movies",
+   "Dramas",
+   "Comedies",
+   "International TV Shows",
+   "Documentaries",
+   "Action & Adventure",
+   "TV Dramas",
+   "Independent Movies"
+  ],
+  "totals": {
+   "International Movies": 2752,
+   "Dramas": 2427,
+   "Comedies": 1674,
+   "International TV Shows": 1351,
+   "Documentaries": 869,
+   "Action & Adventure": 859,
+   "TV Dramas": 763,
+   "Independent Movies": 756
+  },
+  "titles_total": 8807,
+  "rows": [
+   {
+    "year": 2016,
+    "partial": false,
+    "titles": 429,
+    "International Movies": 82,
+    "Dramas": 65,
+    "Comedies": 48,
+    "International TV Shows": 86,
+    "Documentaries": 68,
+    "Action & Adventure": 18,
+    "TV Dramas": 43,
+    "Independent Movies": 31
+   },
+   {
+    "year": 2017,
+    "partial": false,
+    "titles": 1188,
+    "International Movies": 395,
+    "Dramas": 293,
+    "Comedies": 177,
+    "International TV Shows": 205,
+    "Documentaries": 206,
+    "Action & Adventure": 97,
+    "TV Dramas": 130,
+    "Independent Movies": 116
+   },
+   {
+    "year": 2018,
+    "partial": false,
+    "titles": 1649,
+    "International Movies": 668,
+    "Dramas": 531,
+    "Comedies": 297,
+    "International TV Shows": 214,
+    "Documentaries": 167,
+    "Action & Adventure": 173,
+    "TV Dramas": 109,
+    "Independent Movies": 163
+   },
+   {
+    "year": 2019,
+    "partial": false,
+    "titles": 2016,
+    "International Movies": 610,
+    "Dramas": 564,
+    "Comedies": 420,
+    "International TV Shows": 335,
+    "Documentaries": 188,
+    "Action & Adventure": 202,
+    "TV Dramas": 164,
+    "Independent Movies": 201
+   },
+   {
+    "year": 2020,
+    "partial": false,
+    "titles": 1879,
+    "International Movies": 575,
+    "Dramas": 535,
+    "Comedies": 416,
+    "International TV Shows": 277,
+    "Documentaries": 118,
+    "Action & Adventure": 170,
+    "TV Dramas": 164,
+    "Independent Movies": 148
+   },
+   {
+    "year": 2021,
+    "partial": true,
+    "titles": 1498,
+    "International Movies": 408,
+    "Dramas": 412,
+    "Comedies": 299,
+    "International TV Shows": 229,
+    "Documentaries": 99,
+    "Action & Adventure": 196,
+    "TV Dramas": 137,
+    "Independent Movies": 89
+   }
+  ]
+ },
+ "Movie": {
+  "genres": [
+   "International Movies",
+   "Dramas",
+   "Comedies",
+   "Documentaries",
+   "Action & Adventure",
+   "Independent Movies",
+   "Children & Family Movies",
+   "Romantic Movies"
+  ],
+  "totals": {
+   "International Movies": 2752,
+   "Dramas": 2427,
+   "Comedies": 1674,
+   "Documentaries": 869,
+   "Action & Adventure": 859,
+   "Independent Movies": 756,
+   "Children & Family Movies": 641,
+   "Romantic Movies": 616
+  },
+  "titles_total": 6131,
+  "rows": [
+   {
+    "year": 2016,
+    "partial": false,
+    "titles": 253,
+    "International Movies": 82,
+    "Dramas": 65,
+    "Comedies": 48,
+    "Documentaries": 68,
+    "Action & Adventure": 18,
+    "Independent Movies": 31,
+    "Children & Family Movies": 20,
+    "Romantic Movies": 7
+   },
+   {
+    "year": 2017,
+    "partial": false,
+    "titles": 839,
+    "International Movies": 395,
+    "Dramas": 293,
+    "Comedies": 177,
+    "Documentaries": 206,
+    "Action & Adventure": 97,
+    "Independent Movies": 116,
+    "Children & Family Movies": 78,
+    "Romantic Movies": 63
+   },
+   {
+    "year": 2018,
+    "partial": false,
+    "titles": 1237,
+    "International Movies": 668,
+    "Dramas": 531,
+    "Comedies": 297,
+    "Documentaries": 167,
+    "Action & Adventure": 173,
+    "Independent Movies": 163,
+    "Children & Family Movies": 85,
+    "Romantic Movies": 108
+   },
+   {
+    "year": 2019,
+    "partial": false,
+    "titles": 1424,
+    "International Movies": 610,
+    "Dramas": 564,
+    "Comedies": 420,
+    "Documentaries": 188,
+    "Action & Adventure": 202,
+    "Independent Movies": 201,
+    "Children & Family Movies": 147,
+    "Romantic Movies": 150
+   },
+   {
+    "year": 2020,
+    "partial": false,
+    "titles": 1284,
+    "International Movies": 575,
+    "Dramas": 535,
+    "Comedies": 416,
+    "Documentaries": 118,
+    "Action & Adventure": 170,
+    "Independent Movies": 148,
+    "Children & Family Movies": 170,
+    "Romantic Movies": 173
+   },
+   {
+    "year": 2021,
+    "partial": true,
+    "titles": 993,
+    "International Movies": 408,
+    "Dramas": 412,
+    "Comedies": 299,
+    "Documentaries": 99,
+    "Action & Adventure": 196,
+    "Independent Movies": 89,
+    "Children & Family Movies": 122,
+    "Romantic Movies": 114
+   }
+  ]
+ },
+ "TV Show": {
+  "genres": [
+   "International TV Shows",
+   "TV Dramas",
+   "TV Comedies",
+   "Crime TV Shows",
+   "Kids' TV",
+   "Docuseries",
+   "Romantic TV Shows",
+   "Reality TV"
+  ],
+  "totals": {
+   "International TV Shows": 1351,
+   "TV Dramas": 763,
+   "TV Comedies": 581,
+   "Crime TV Shows": 470,
+   "Kids' TV": 451,
+   "Docuseries": 395,
+   "Romantic TV Shows": 370,
+   "Reality TV": 255
+  },
+  "titles_total": 2676,
+  "rows": [
+   {
+    "year": 2016,
+    "partial": false,
+    "titles": 176,
+    "International TV Shows": 86,
+    "TV Dramas": 43,
+    "TV Comedies": 40,
+    "Crime TV Shows": 27,
+    "Kids' TV": 40,
+    "Docuseries": 28,
+    "Romantic TV Shows": 42,
+    "Reality TV": 5
+   },
+   {
+    "year": 2017,
+    "partial": false,
+    "titles": 349,
+    "International TV Shows": 205,
+    "TV Dramas": 130,
+    "TV Comedies": 62,
+    "Crime TV Shows": 63,
+    "Kids' TV": 44,
+    "Docuseries": 56,
+    "Romantic TV Shows": 60,
+    "Reality TV": 15
+   },
+   {
+    "year": 2018,
+    "partial": false,
+    "titles": 412,
+    "International TV Shows": 214,
+    "TV Dramas": 109,
+    "TV Comedies": 100,
+    "Crime TV Shows": 85,
+    "Kids' TV": 65,
+    "Docuseries": 64,
+    "Romantic TV Shows": 44,
+    "Reality TV": 41
+   },
+   {
+    "year": 2019,
+    "partial": false,
+    "titles": 592,
+    "International TV Shows": 335,
+    "TV Dramas": 164,
+    "TV Comedies": 117,
+    "Crime TV Shows": 110,
+    "Kids' TV": 83,
+    "Docuseries": 89,
+    "Romantic TV Shows": 96,
+    "Reality TV": 60
+   },
+   {
+    "year": 2020,
+    "partial": false,
+    "titles": 595,
+    "International TV Shows": 277,
+    "TV Dramas": 164,
+    "TV Comedies": 126,
+    "Crime TV Shows": 102,
+    "Kids' TV": 108,
+    "Docuseries": 80,
+    "Romantic TV Shows": 67,
+    "Reality TV": 80
+   },
+   {
+    "year": 2021,
+    "partial": true,
+    "titles": 505,
+    "International TV Shows": 229,
+    "TV Dramas": 137,
+    "TV Comedies": 118,
+    "Crime TV Shows": 78,
+    "Kids' TV": 98,
+    "Docuseries": 71,
+    "Romantic TV Shows": 60,
+    "Reality TV": 54
+   }
+  ]
+ }
+}

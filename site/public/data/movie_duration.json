@@ -1,0 +1,155 @@
+{
+ "minutes": [
+  {
+   "bin": "0–9",
+   "start": 0,
+   "count": 4
+  },
+  {
+   "bin": "10–19",
+   "start": 10,
+   "count": 22
+  },
+  {
+   "bin": "20–29",
+   "start": 20,
+   "count": 98
+  },
+  {
+   "bin": "30–39",
+   "start": 30,
+   "count": 46
+  },
+  {
+   "bin": "40–49",
+   "start": 40,
+   "count": 107
+  },
+  {
+   "bin": "50–59",
+   "start": 50,
+   "count": 181
+  },
+  {
+   "bin": "60–69",
+   "start": 60,
+   "count": 267
+  },
+  {
+   "bin": "70–79",
+   "start": 70,
+   "count": 327
+  },
+  {
+   "bin": "80–89",
+   "start": 80,
+   "count": 789
+  },
+  {
+   "bin": "90–99",
+   "start": 90,
+   "count": 1368
+  },
+  {
+   "bin": "100–109",
+   "start": 100,
+   "count": 1030
+  },
+  {
+   "bin": "110–119",
+   "start": 110,
+   "count": 694
+  },
+  {
+   "bin": "120–129",
+   "start": 120,
+   "count": 452
+  },
+  {
+   "bin": "130–139",
+   "start": 130,
+   "count": 318
+  },
+  {
+   "bin": "140–149",
+   "start": 140,
+   "count": 166
+  },
+  {
+   "bin": "150–159",
+   "start": 150,
+   "count": 105
+  },
+  {
+   "bin": "160–169",
+   "start": 160,
+   "count": 71
+  },
+  {
+   "bin": "170–179",
+   "start": 170,
+   "count": 37
+  },
+  {
+   "bin": "180+",
+   "start": 180,
+   "count": 49
+  }
+ ],
+ "minutes_stats": {
+  "n": 6131,
+  "median": 98.0,
+  "p25": 87.0,
+  "p75": 114.0,
+  "share_80_to_120": 0.6421,
+  "max": 312
+ },
+ "seasons": [
+  {
+   "bin": "1",
+   "count": 1793
+  },
+  {
+   "bin": "2",
+   "count": 425
+  },
+  {
+   "bin": "3",
+   "count": 199
+  },
+  {
+   "bin": "4",
+   "count": 95
+  },
+  {
+   "bin": "5",
+   "count": 65
+  },
+  {
+   "bin": "6",
+   "count": 33
+  },
+  {
+   "bin": "7",
+   "count": 23
+  },
+  {
+   "bin": "8",
+   "count": 17
+  },
+  {
+   "bin": "9",
+   "count": 9
+  },
+  {
+   "bin": "10+",
+   "count": 17
+  }
+ ],
+ "seasons_stats": {
+  "n": 2676,
+  "median": 1.0,
+  "one_season_share": 0.67,
+  "three_plus_share": 0.1712
+ }
+}

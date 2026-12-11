@@ -1,0 +1,20 @@
+[
+ {
+  "type": "All",
+  "total": 8807,
+  "missing": 2634,
+  "rate": 0.2991
+ },
+ {
+  "type": "Movie",
+  "total": 6131,
+  "missing": 188,
+  "rate": 0.0307
+ },
+ {
+  "type": "TV Show",
+  "total": 2676,
+  "missing": 2446,
+  "rate": 0.9141
+ }
+]

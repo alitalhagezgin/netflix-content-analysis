@@ -1,0 +1,377 @@
+{
+ "All": {
+  "top": [
+   {
+    "country": "United States",
+    "count": 3211,
+    "share": 0.4026
+   },
+   {
+    "country": "India",
+    "count": 1008,
+    "share": 0.1264
+   },
+   {
+    "country": "United Kingdom",
+    "count": 628,
+    "share": 0.0787
+   },
+   {
+    "country": "Canada",
+    "count": 271,
+    "share": 0.034
+   },
+   {
+    "country": "Japan",
+    "count": 259,
+    "share": 0.0325
+   },
+   {
+    "country": "France",
+    "count": 213,
+    "share": 0.0267
+   },
+   {
+    "country": "South Korea",
+    "count": 212,
+    "share": 0.0266
+   },
+   {
+    "country": "Spain",
+    "count": 181,
+    "share": 0.0227
+   },
+   {
+    "country": "Mexico",
+    "count": 134,
+    "share": 0.0168
+   },
+   {
+    "country": "Australia",
+    "count": 117,
+    "share": 0.0147
+   },
+   {
+    "country": "Egypt",
+    "count": 112,
+    "share": 0.014
+   },
+   {
+    "country": "Turkey",
+    "count": 111,
+    "share": 0.0139
+   },
+   {
+    "country": "Germany",
+    "count": 103,
+    "share": 0.0129
+   },
+   {
+    "country": "China",
+    "count": 100,
+    "share": 0.0125
+   },
+   {
+    "country": "Nigeria",
+    "count": 96,
+    "share": 0.012
+   }
+  ],
+  "known_titles": 7976,
+  "unknown_titles": 831,
+  "non_us_share_by_year": [
+   {
+    "year": 2016,
+    "partial": false,
+    "known": 410,
+    "non_us": 231,
+    "non_us_share": 0.5634
+   },
+   {
+    "year": 2017,
+    "partial": false,
+    "known": 1123,
+    "non_us": 719,
+    "non_us_share": 0.6402
+   },
+   {
+    "year": 2018,
+    "partial": false,
+    "known": 1530,
+    "non_us": 1028,
+    "non_us_share": 0.6719
+   },
+   {
+    "year": 2019,
+    "partial": false,
+    "known": 1858,
+    "non_us": 1090,
+    "non_us_share": 0.5867
+   },
+   {
+    "year": 2020,
+    "partial": false,
+    "known": 1771,
+    "non_us": 1061,
+    "non_us_share": 0.5991
+   },
+   {
+    "year": 2021,
+    "partial": true,
+    "known": 1140,
+    "non_us": 600,
+    "non_us_share": 0.5263
+   }
+  ]
+ },
+ "Movie": {
+  "top": [
+   {
+    "country": "United States",
+    "count": 2364,
+    "share": 0.4154
+   },
+   {
+    "country": "India",
+    "count": 927,
+    "share": 0.1629
+   },
+   {
+    "country": "United Kingdom",
+    "count": 382,
+    "share": 0.0671
+   },
+   {
+    "country": "Canada",
+    "count": 187,
+    "share": 0.0329
+   },
+   {
+    "country": "France",
+    "count": 149,
+    "share": 0.0262
+   },
+   {
+    "country": "Spain",
+    "count": 129,
+    "share": 0.0227
+   },
+   {
+    "country": "Egypt",
+    "count": 98,
+    "share": 0.0172
+   },
+   {
+    "country": "Nigeria",
+    "count": 87,
+    "share": 0.0153
+   },
+   {
+    "country": "Mexico",
+    "count": 86,
+    "share": 0.0151
+   },
+   {
+    "country": "Japan",
+    "count": 85,
+    "share": 0.0149
+   },
+   {
+    "country": "Indonesia",
+    "count": 83,
+    "share": 0.0146
+   },
+   {
+    "country": "Turkey",
+    "count": 81,
+    "share": 0.0142
+   },
+   {
+    "country": "Germany",
+    "count": 78,
+    "share": 0.0137
+   },
+   {
+    "country": "Philippines",
+    "count": 77,
+    "share": 0.0135
+   },
+   {
+    "country": "Hong Kong",
+    "count": 76,
+    "share": 0.0134
+   }
+  ],
+  "known_titles": 5691,
+  "unknown_titles": 440,
+  "non_us_share_by_year": [
+   {
+    "year": 2016,
+    "partial": false,
+    "known": 244,
+    "non_us": 122,
+    "non_us_share": 0.5
+   },
+   {
+    "year": 2017,
+    "partial": false,
+    "known": 814,
+    "non_us": 497,
+    "non_us_share": 0.6106
+   },
+   {
+    "year": 2018,
+    "partial": false,
+    "known": 1192,
+    "non_us": 818,
+    "non_us_share": 0.6862
+   },
+   {
+    "year": 2019,
+    "partial": false,
+    "known": 1349,
+    "non_us": 742,
+    "non_us_share": 0.55
+   },
+   {
+    "year": 2020,
+    "partial": false,
+    "known": 1223,
+    "non_us": 735,
+    "non_us_share": 0.601
+   },
+   {
+    "year": 2021,
+    "partial": true,
+    "known": 770,
+    "non_us": 392,
+    "non_us_share": 0.5091
+   }
+  ]
+ },
+ "TV Show": {
+  "top": [
+   {
+    "country": "United States",
+    "count": 847,
+    "share": 0.3707
+   },
+   {
+    "country": "United Kingdom",
+    "count": 246,
+    "share": 0.1077
+   },
+   {
+    "country": "Japan",
+    "count": 174,
+    "share": 0.0761
+   },
+   {
+    "country": "South Korea",
+    "count": 165,
+    "share": 0.0722
+   },
+   {
+    "country": "Canada",
+    "count": 84,
+    "share": 0.0368
+   },
+   {
+    "country": "India",
+    "count": 81,
+    "share": 0.0354
+   },
+   {
+    "country": "Taiwan",
+    "count": 70,
+    "share": 0.0306
+   },
+   {
+    "country": "France",
+    "count": 64,
+    "share": 0.028
+   },
+   {
+    "country": "Australia",
+    "count": 56,
+    "share": 0.0245
+   },
+   {
+    "country": "Spain",
+    "count": 52,
+    "share": 0.0228
+   },
+   {
+    "country": "Mexico",
+    "count": 48,
+    "share": 0.021
+   },
+   {
+    "country": "China",
+    "count": 41,
+    "share": 0.0179
+   },
+   {
+    "country": "Turkey",
+    "count": 30,
+    "share": 0.0131
+   },
+   {
+    "country": "Brazil",
+    "count": 28,
+    "share": 0.0123
+   },
+   {
+    "country": "Colombia",
+    "count": 25,
+    "share": 0.0109
+   }
+  ],
+  "known_titles": 2285,
+  "unknown_titles": 391,
+  "non_us_share_by_year": [
+   {
+    "year": 2016,
+    "partial": false,
+    "known": 166,
+    "non_us": 109,
+    "non_us_share": 0.6566
+   },
+   {
+    "year": 2017,
+    "partial": false,
+    "known": 309,
+    "non_us": 222,
+    "non_us_share": 0.7184
+   },
+   {
+    "year": 2018,
+    "partial": false,
+    "known": 338,
+    "non_us": 210,
+    "non_us_share": 0.6213
+   },
+   {
+    "year": 2019,
+    "partial": false,
+    "known": 509,
+    "non_us": 348,
+    "non_us_share": 0.6837
+   },
+   {
+    "year": 2020,
+    "partial": false,
+    "known": 548,
+    "non_us": 326,
+    "non_us_share": 0.5949
+   },
+   {
+    "year": 2021,
+    "partial": true,
+    "known": 370,
+    "non_us": 208,
+    "non_us_share": 0.5622
+   }
+  ]
+ }
+}
