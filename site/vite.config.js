@@ -6,4 +6,6 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
   plugins: [react()],
   base: process.env.BASE_PATH ?? '/netflix-content-analysis/',
+  // Recharts alone is ~400 kB minified; one bundle is fine for a single static page.
+  build: { chunkSizeWarningLimit: 800 },
 })
