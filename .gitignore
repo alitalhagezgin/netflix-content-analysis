@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# No notebooks in this repo (keeps the GitHub language bar Python/JavaScript only)
+*.ipynb
+.ipynb_checkpoints/
+
+# Node / Vite
+node_modules/
+site/dist/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

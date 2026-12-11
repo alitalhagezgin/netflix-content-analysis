@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Keep the raw Kaggle file byte-for-byte as downloaded.
+data/raw/** -text
