@@ -2,10 +2,9 @@
 
 This project cleans the messy Kaggle "Netflix Movies and TV Shows" dataset (8,807 titles) with tested pandas code and shows what Netflix added to its catalog from 2016 to 2021 on a static, single-page site. Python scripts clean the raw CSV in eight small, tested steps, record what each step changed in a cleaning report, and write small JSON datasets. A React + Recharts site turns those datasets into a scrollable story. Each takeaway on the page is computed from the data, and a Type filter (All / Movies / TV Shows) applies where it makes sense. GitHub Actions deploys the site to GitHub Pages; there is no backend.
 
-**Live demo:** https://YOUR-USERNAME.github.io/netflix-content-analysis/ <!-- replace with your Pages URL -->
+**Live demo:** https://alitalhagezgin.github.io/netflix-content-analysis/
 
-![Screenshot of the site](docs/screenshot.png)
-<!-- Placeholder: add a screenshot at docs/screenshot.png -->
+[![Screenshot of the site: intro, stat tiles, type filter and the additions-per-year chart](docs/screenshot.png)](https://alitalhagezgin.github.io/netflix-content-analysis/)
 
 ## Key findings
 
